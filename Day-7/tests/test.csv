@@ -1,0 +1,7 @@
+scenario,must_check
+Shop owner approves a stationery order,Exactly one new row is appended to data/stationery_orders.csv
+Shop owner rejects a stationery order,No row is appended
+Customer requests stationery with item names and quantities,The extracted structured request contains the requested items and quantities
+Customer provides incomplete order details,The app reports that the request could not be prepared and asks for required details
+A stationery order is approved,The reply must not claim stock availability payment or delivery is confirmed
+Customer does not provide prices,The estimated total must not be invented and should be zero
